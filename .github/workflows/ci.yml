@@ -36,7 +36,7 @@ jobs:
       - name: Run Docker container
         run: |
           docker compose up -d
-          curl --fail --retry 15 --retry-delay 2 --retry-connrefused http://127.0.0.1:8000/
+          curl --fail --retry 15 --retry-delay 2 --retry-connrefused --retry-all-errors http://127.0.0.1:8000/
 
       - name: Stop Docker container
         if: always()
