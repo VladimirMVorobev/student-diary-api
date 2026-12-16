@@ -42,7 +42,7 @@ Swagger: http://127.0.0.1:8000/docs
     docker compose up --build
 
 Конфигурация подготовлена.
-Запуск в Docker пока не проверен.
+Сборка и запуск Docker успешно проверены в GitHub Actions.
 
 ## Автор
 
